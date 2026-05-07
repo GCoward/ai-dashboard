@@ -1,0 +1,61 @@
+[10:35:07.631] [INFO] Running addon-a11y-addon-test automigration
+[10:35:07.631] [DEBUG] Extracting storybook data...
+[10:35:07.631] [DEBUG] Getting Storybook info...
+[10:35:07.713] [DEBUG] Loading main config...
+[10:35:07.713] [DEBUG] Getting stories paths...
+[10:35:07.723] [DEBUG] Getting package manager...
+[10:35:07.726] [DEBUG] Getting package.json info for D:/Gareth/career/Training/ai-dashboard/package.json...
+[10:35:07.726] [DEBUG] Getting Storybook version...
+[10:35:07.726] [DEBUG] Detecting CSF factory usage...
+[10:35:07.733] [INFO] Checking possible migrations..
+[10:35:07.733] [DEBUG] Running [36maddon-a11y-addon-test[39m migration checks
+[10:35:07.806] [DEBUG] End of [36maddon-a11y-addon-test[39m migration checks
+[10:35:07.806] [INFO] 🔎 found a '[36maddon-a11y-addon-test[39m' migration:
+[10:35:07.807] [INFO] ✅ ran [36maddon-a11y-addon-test[39m migration
+[10:35:07.807] [INFO] [32mMigration check ran successfully[39m
+[10:35:07.807] [INFO] [1mSuccessful migrations:[22m
+
+[32maddon-a11y-addon-test[39m
+
+─────────────────────────────────────────────────
+
+If you'd like to run the migrations again, you can do so by running 
+[36mnpx storybook automigrate[39m
+
+The automigrations try to migrate common patterns in your project, but might not contain everything needed to migrate to the latest version of Storybook.
+
+Please check the changelog and migration guide for manual migrations and more information: 
+https://storybook.js.org/docs/releases/migration-guide?ref=upgrade
+And reach out on Discord if you need help: https://discord.gg/storybook
+[10:35:07.807] [INFO] Installing dependencies...
+[10:35:07.807] [DEBUG] Executing command: npm install
+[10:35:13.856] [ERROR] Installation of dependencies failed! {"error":"ExecaError: Command failed with exit code 1: npm.cmd install\n\nnpm error code E404\nnpm error 404 Not Found - GET https://registry.npmjs.org/next-jest - Not found\nnpm error 404\nnpm error 404  The requested resource 'next-jest@^1.0.5' could not be found or you do not have permission to access it.\nnpm error 404\nnpm error 404 Note that you can also install from a\nnpm error 404 tarball, folder, http url, or git url.\nnpm error A complete log of this run can be found in: C:\\Users\\garet\\AppData\\Local\\npm-cache\\_logs\\2026-05-06T09_35_07_990Z-debug-0.log\n    at getFinalError (file:///C:/Users/garet/AppData/Local/npm-cache/_npx/3ae731e0fbcbedd1/node_modules/storybook/dist/_node-chunks/chunk-H4PWFMMO.js:13134:10)\n    at makeError (file:///C:/Users/garet/AppData/Local/npm-cache/_npx/3ae731e0fbcbedd1/node_modules/storybook/dist/_node-chunks/chunk-H4PWFMMO.js:14670:15)\n    at getAsyncResult (file:///C:/Users/garet/AppData/Local/npm-cache/_npx/3ae731e0fbcbedd1/node_modules/storybook/dist/_node-chunks/chunk-H4PWFMMO.js:17316:158)\n    at handlePromise (file:///C:/Users/garet/AppData/Local/npm-cache/_npx/3ae731e0fbcbedd1/node_modules/storybook/dist/_node-chunks/chunk-H4PWFMMO.js:17302:162)\n    at async Object.executeTaskWithSpinner (file:///C:/Users/garet/AppData/Local/npm-cache/_npx/3ae731e0fbcbedd1/node_modules/storybook/dist/_node-chunks/chunk-O2B7U3US.js:3683:11)\n    at async NPMProxy.installDependencies (file:///C:/Users/garet/AppData/Local/npm-cache/_npx/3ae731e0fbcbedd1/node_modules/storybook/dist/_node-chunks/chunk-H4PWFMMO.js:11279:5)\n    at async doAutomigrate (file:///C:/Users/garet/AppData/Local/npm-cache/_npx/3ae731e0fbcbedd1/node_modules/@storybook/cli/dist/_node-chunks/run-7LEO2IWT.js:7784:32)\n    at async file:///C:/Users/garet/AppData/Local/npm-cache/_npx/3ae731e0fbcbedd1/node_modules/@storybook/cli/dist/_node-chunks/run-7LEO2IWT.js:9727:90\n    at async withTelemetry (file:///C:/Users/garet/AppData/Local/npm-cache/_npx/3ae731e0fbcbedd1/node_modules/storybook/dist/_node-chunks/chunk-UYONHJJP.js:225:12)"}
+[10:35:13.856] [ERROR] [38;2;241;97;97mExecaError: Command failed with exit code 1: npm.cmd install
+
+npm error code E404
+npm error 404 Not Found - GET https://registry.npmjs.org/next-jest - Not found
+npm error 404
+npm error 404  The requested resource 'next-jest@^1.0.5' could not be found or you do not have permission to access it.
+npm error 404
+npm error 404 Note that you can also install from a
+npm error 404 tarball, folder, http url, or git url.
+npm error A complete log of this run can be found in: C:\Users\garet\AppData\Local\npm-cache\_logs\2026-05-06T09_35_07_990Z-debug-0.log[39m
+    at getFinalError (file:///C:/Users/garet/AppData/Local/npm-cache/_npx/3ae731e0fbcbedd1/node_modules/storybook/dist/_node-chunks/chunk-H4PWFMMO.js:13134:10)
+    at makeError (file:///C:/Users/garet/AppData/Local/npm-cache/_npx/3ae731e0fbcbedd1/node_modules/storybook/dist/_node-chunks/chunk-H4PWFMMO.js:14670:15)
+    at getAsyncResult (file:///C:/Users/garet/AppData/Local/npm-cache/_npx/3ae731e0fbcbedd1/node_modules/storybook/dist/_node-chunks/chunk-H4PWFMMO.js:17316:158)
+    at handlePromise (file:///C:/Users/garet/AppData/Local/npm-cache/_npx/3ae731e0fbcbedd1/node_modules/storybook/dist/_node-chunks/chunk-H4PWFMMO.js:17302:162)
+    at async Object.executeTaskWithSpinner (file:///C:/Users/garet/AppData/Local/npm-cache/_npx/3ae731e0fbcbedd1/node_modules/storybook/dist/_node-chunks/chunk-O2B7U3US.js:3683:11)
+    at async NPMProxy.installDependencies (file:///C:/Users/garet/AppData/Local/npm-cache/_npx/3ae731e0fbcbedd1/node_modules/storybook/dist/_node-chunks/chunk-H4PWFMMO.js:11279:5)
+    at async doAutomigrate (file:///C:/Users/garet/AppData/Local/npm-cache/_npx/3ae731e0fbcbedd1/node_modules/@storybook/cli/dist/_node-chunks/run-7LEO2IWT.js:7784:32)
+    at async file:///C:/Users/garet/AppData/Local/npm-cache/_npx/3ae731e0fbcbedd1/node_modules/@storybook/cli/dist/_node-chunks/run-7LEO2IWT.js:9727:90
+    at async withTelemetry (file:///C:/Users/garet/AppData/Local/npm-cache/_npx/3ae731e0fbcbedd1/node_modules/storybook/dist/_node-chunks/chunk-UYONHJJP.js:225:12)
+[10:35:14.579] [ERROR] ExecaError: Command failed with exit code 1: npm.cmd install
+
+npm error code E404
+npm error 404 Not Found - GET https://registry.npmjs.org/next-jest - Not found
+npm error 404
+npm error 404  The requested resource 'next-jest@^1.0.5' could not be found or you do not have permission to access it.
+npm error 404
+npm error 404 Note that you can also install from a
+npm error 404 tarball, folder, http url, or git url.
+npm error A complete log of this run can be found in: C:\Users\garet\AppData\Local\npm-cache\_logs\2026-05-06T09_35_07_990Z-debug-0.log
